@@ -1,0 +1,26 @@
+{
+  "N": 1600,
+  "center_vertices": [],
+  "config_path": "results\\reproduction\\run_20251208_173144\\config.json",
+  "hist_geodesic": {},
+  "mean_geodesic": NaN,
+  "micro": {
+    "avg_degree": 2.0,
+    "ensemble": "bounded_out_fan_dag",
+    "max_out": 5,
+    "mode": "sample",
+    "n_nodes": 28
+  },
+  "n_pairs": 0,
+  "n_pockets_sampled": 0,
+  "n_pockets_target": 32,
+  "observer_params": {
+    "closure_radius": 3,
+    "max_visible_fraction": 0.85,
+    "pocket_size": 3
+  },
+  "pocket_sizes": [],
+  "run_dir": "results\\reproduction\\run_20251208_173144",
+  "std_geodesic": 0.0,
+  "substrate_index": 0
+}

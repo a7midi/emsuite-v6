@@ -1,0 +1,65 @@
+{
+  "seed": 0,
+  "n_substrates": 12,
+  "proj_mode": "coarsen",
+  "micro": {
+    "mode": "sample",
+    "micro_n_nodes": 28,
+    "micro_avg_degree": 2.5,
+    "micro_max_out": 6,
+    "micro_ensemble": "bounded_out_fan_dag",
+    "n_micro_graphs": 96,
+    "population_size": 64,
+    "generations": 25,
+    "elite_fraction": 0.25,
+    "edge_prob": 0.25,
+    "mutations_per_child": 2,
+    "projection_mode": "coarsen",
+    "enforce_surjective_rules": false
+  },
+  "observers": {
+    "n_observers": 250,
+    "pocket_size": 3,
+    "closure_radius": 3,
+    "max_visible_fraction": 0.85,
+    "sample_on_condensation": true,
+    "steps": 3,
+    "entropy_method": "local"
+  },
+  "macro": {
+    "N_values": [
+      800,
+      1600,
+      3200
+    ],
+    "seeds_per_N": 10,
+    "block_scales": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "cone_r_values": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "cone_targets": 10,
+    "observer_geometry": true,
+    "observers_per_macro_graph": 64,
+    "observer_min_visible_nodes": 32,
+    "alpha_q": 2.0
+  },
+  "invariance": {
+    "enabled": true,
+    "trials": 5,
+    "tolerance_abs": 1e-09,
+    "tolerance_rel": 1e-08,
+    "schedule_compare": true
+  },
+  "out_root": "results/reproduction"
+}
